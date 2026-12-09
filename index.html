@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HAPPY BIRTHDAY MICKAËLLA</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      min-height: 100vh;
+      background-color: #0e0e10;
+      color: #f5f5f7;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      padding: 48px 20px 72px;
+    }
+
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+    }
+
+    /* Centered All-Caps Birthday Heading */
+    .hero {
+      text-align: center;
+      margin-bottom: 56px;
+      padding-bottom: 32px;
+      border-bottom: 1px solid #26262a;
+    }
+
+    .hero h1 {
+      font-size: clamp(2rem, 5vw, 3.6rem);
+      font-weight: 900;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      line-height: 1.15;
+      color: #ffffff;
+    }
+
+    /* Straight-Line Vertical Stack of Photo + Side Message Rows */
+    .straight-line-list {
+      display: flex;
+      flex-direction: column;
+      gap: 32px;
+    }
+
+    .item-row {
+      display: flex;
+      align-items: center;
+      gap: 32px;
+      background-color: #17171a;
+      border: 1px solid #26262a;
+      border-radius: 18px;
+      padding: 20px;
+    }
+
+    .item-row img {
+      width: 240px;
+      height: 280px;
+      object-fit: cover;
+      border-radius: 12px;
+      flex-shrink: 0;
+    }
+
+    .item-message {
+      flex: 1;
+      padding: 6px 10px;
+    }
+
+    .item-message p {
+      font-size: clamp(1.05rem, 2vw, 1.25rem);
+      line-height: 1.65;
+      color: #e4e4e7;
+    }
+
+    /* Big Heart Emoji at the Bottom */
+    .bottom-heart {
+      text-align: center;
+      margin-top: 56px;
+      font-size: clamp(4.5rem, 12vw, 7.5rem);
+      line-height: 1;
+    }
+
+    /* Mobile Screen Adjustment */
+    @media (max-width: 700px) {
+      .item-row {
+        flex-direction: column;
+        text-align: center;
+        padding: 16px;
+        gap: 16px;
+      }
+
+      .item-row img {
+        width: 100%;
+        max-width: 340px;
+        height: auto;
+        aspect-ratio: 4 / 5;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="hero">
+      <h1>HAPPY BIRTHDAY MICKAËLLA</h1>
+    </header>
+
+    <main class="straight-line-list">
+      <!-- Image 1 -->
+      <section class="item-row">
+        <img src="WhatsApp Image 2026-12-09 at 06.56.55.jpeg" alt="Mickaëlla photo 1" />
+        <div class="item-message">
+          <p>
+            Joyeux anniversaire, Mickaëlla ! Having a friend like you in my corner makes life brighter every single day.
+          </p>
+        </div>
+      </section>
+
+      <!-- Image 2 -->
+      <section class="item-row">
+        <img src="WhatsApp Image 2026-12-09 at 07.00.08 (1).jpeg" alt="Mickaëlla photo 2" />
+        <div class="item-message">
+          <p>
+            Wishing you a year full of real peace, big laughs, and everything your heart is chasing—tu mérites le meilleur.
+          </p>
+        </div>
+      </section>
+
+      <!-- Image 3 -->
+      <section class="item-row">
+        <img src="WhatsApp Image 2026-12-09 at 07.00.08 (2).jpeg" alt="Mickaëlla photo 3" />
+        <div class="item-message">
+          <p>
+            Thank you for the loyalty, the memories, and the genuine energy you always bring—je suis vraiment reconnaissant pour notre amitié.
+          </p>
+        </div>
+      </section>
+
+      <!-- Image 4 -->
+      <section class="item-row">
+        <img src="WhatsApp Image 2026-12-09 at 07.00.08.jpeg" alt="Mickaëlla photo 4" />
+        <div class="item-message">
+          <p>
+            May this new chapter give you every blessing you’ve been working for and keep that smile going strong—continue de briller.
+          </p>
+        </div>
+      </section>
+
+      <!-- Image 5 -->
+      <section class="item-row">
+        <img src="WhatsApp Image 2026-12-09 at 07.00.09.jpeg" alt="Mickaëlla photo 5" />
+        <div class="item-message">
+          <p>
+            Happy birthday to a real one—que cette nouvelle année soit à la hauteur de tout ce que tu es.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <div class="bottom-heart" aria-label="Big heart">❤️</div>
+  </div>
+</body>
+</html>
